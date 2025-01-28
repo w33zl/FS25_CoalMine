@@ -6,8 +6,14 @@
         <en>[DEV] Coal Mine</en>
     </title>
     <description>
-        <en><![CDATA[ DO NOT FORGET A DESCRIPTION - CHANGE THIS! ]]></en>
-    </description>
+<en><![CDATA[
+The coalmine shaft extract coal from the underground coal mine. This is a convenient way of acquiring coal for your production facilities.
+
+Coal Mine Shaft
+Output: COAL
+Capacity: 2200L/hour
+Price: $45000
+]]></en>
     <iconFilename>icon_CoalMine.dds</iconFilename>
     <storeItems>
         <storeItem xmlFilename="xml/coalMineShaft.xml"/>
