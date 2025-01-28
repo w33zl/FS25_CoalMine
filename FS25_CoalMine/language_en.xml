@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <translationContributors>w33zl</translationContributors>
+    <texts>
+        <text name="coalMineShaft" text="Coal Mine Shaft" />
+        <text name="function_heapSpawnerCoal" text="Coal can be collected free of charge from this building" />
+    </texts>
+</l10n>

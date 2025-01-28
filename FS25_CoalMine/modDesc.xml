@@ -4,6 +4,8 @@
     <version>1.0.0.0-dev</version>
     <title>
         <en>[DEV] Coal Mine</en>
+        <de>[DEV] Kohlebergwerk</de>
+        <fr>[DEV] Mine De Charbon</fr>
     </title>
     <description>
 <en><![CDATA[
@@ -14,7 +16,24 @@ Output: COAL
 Capacity: 2200L/hour
 Price: $45000
 ]]></en>
+    <de><![CDATA[
+Der Bergwerksschacht fördert die Kohle aus dem unterirdischen Bergwerk. Dies ist ein bequemer Weg, um Kohle für Ihre Produktionsanlagen zu gewinnen.
+
+Kohlebergwerk-Schacht
+Ausgang: COAL
+Kapazität: 2200L/Stunde
+Preis: $45000
+]]></de><fr><![CDATA[
+Le puits de mine extrait le charbon de la mine souterraine. C'est un moyen pratique d'acquérir du charbon pour vos installations de production.
+
+Puits de mine de charbon
+Sortie : COAL
+Capacité : 2200L/heure
+Prix : 45000
+]]></fr></description>
     <iconFilename>icon_CoalMine.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="language"/>
     <storeItems>
         <storeItem xmlFilename="xml/coalMineShaft.xml"/>
     </storeItems>
@@ -22,4 +41,5 @@ Price: $45000
     <dependencies>
         <dependency>FS25_AdditionalFilltypes</dependency>
     </dependencies>
+
 </modDesc>

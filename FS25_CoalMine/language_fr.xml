@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<translationContributors>Translated by FSBuild (https://github.com/FSBuild) and DeepL</translationContributors>
+	<texts>
+			<text name="coalMineShaft" text="Puits de mine de charbon"/>
+		<text name="function_heapSpawnerCoal" text="Le charbon peut être retiré gratuitement de ce bâtiment."/>
+</texts></l10n>
