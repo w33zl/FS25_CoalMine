@@ -34,5 +34,7 @@
     "**/*.bak",
     "**/*.md",
     "**/language_LANGCODE.xml"
-  ]
+  ],
+  "autoBumpModDescVersion": true,
+  "name": "FS25_CoalMine"
 }
