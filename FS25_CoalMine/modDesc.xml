@@ -1,5 +1,5 @@
 <?xml version="1.0" standalone="no"?>
-<modDesc descVersion="94" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/NMC-TBone/xml-schema/main/modDesc.xsd">
+<modDesc descVersion="96" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/NMC-TBone/xml-schema/main/modDesc.xsd">
     <author>w33zl</author>
     <version>1.0.0.0-dev</version>
     <title>
@@ -22,7 +22,7 @@ Der Bergwerksschacht fördert die Kohle aus dem unterirdischen Bergwerk. Dies is
 Kohlebergwerk-Schacht
 Ausgang: COAL
 Kapazität: 2200L/Stunde
-Preis: $45000
+Preis: €45000
 ]]></de><fr><![CDATA[
 Le puits de mine extrait le charbon de la mine souterraine. C'est un moyen pratique d'acquérir du charbon pour vos installations de production.
 

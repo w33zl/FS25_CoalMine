@@ -9,3 +9,4 @@ docs/*
 *.bak
 */modDesc.build
 */.build/*
+debug.log
